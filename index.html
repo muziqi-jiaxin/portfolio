@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集展示 | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#works">作品</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-noise"></div>
+        <div class="hero-glow hero-glow--1"></div>
+        <div class="hero-glow hero-glow--2"></div>
+        <div class="hero-beam"></div>
+        <div class="hero-beam-core"></div>
+        <div class="hero-beam-hotspot"></div>
+        <div class="hero-dots"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Think. Create. Repeat.</p>
+            <h1 class="hero-title">创意无界·设计有魂</h1>
+            <p class="hero-description">专注于品牌视觉、UI设计与海报创作<br>用设计讲述每一个独特的故事</p>
+            <a href="#works" class="hero-cta">探索作品</a>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-element element-1"></div>
+            <div class="floating-element element-2"></div>
+            <div class="floating-element element-3"></div>
+        </div>
+    </section>
+
+    <section id="works" class="works">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">精选作品</h2>
+            <p class="section-subtitle">涵盖品牌设计、UI/UX、视觉传达等多个领域</p>
+        </div>
+
+        <nav class="category-nav">
+            <button class="category-btn active" data-filter="all">全部</button>
+            <button class="category-btn" data-filter="poster">海报设计</button>
+            <button class="category-btn" data-filter="brand">视觉设计</button>
+            <button class="category-btn" data-filter="album">画册设计</button>
+        </nav>
+
+        <div class="category-section" id="category-poster">
+            <div class="category-header">
+                <div class="category-info">
+                    <span class="category-index">01</span>
+                    <div class="category-text">
+                        <h3 class="category-name">海报设计</h3>
+                        <p class="category-desc">视觉传达与商业海报创意</p>
+                    </div>
+                </div>
+                <span class="category-count">8 Works</span>
+            </div>
+            <div class="works-grid works-grid--poster">
+                <article class="work-item" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/茶颜悦色.png" alt="茶颜悦色海报" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">茶颜悦色品牌海报</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/布达拉宫.png" alt="布达拉宫海报" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">布达拉宫文旅海报</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/豚骨拉面.png" alt="豚骨拉面海报" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">豚骨拉面美食海报</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/冰淇淋.jpg" alt="冰淇淋海报" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">夏日冰淇淋创意海报</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item work-large work-center" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/人像.png" alt="人像摄影海报" loading="eager" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">人像摄影系列</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item" data-category="poster">
+                    <div class="work-image">
+                        <img src="作品集/海报/预见源头、.png" alt="预见源头海报" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">预见源头品牌海报</h3>
+                        </div>
+                    </div>
+                </article>
+                <article class="work-item" data-category="poster" data-pdf="作品集/海报/电商促销 Banner.pdf">
+                    <div class="work-image">
+                        <img src="作品集/电商促销LOGO.png" alt="电商促销LOGO" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">海报设计</span>
+                            <h3 class="work-title">电商促销 Banner</h3>
+                            <p class="work-hint">点击预览 PDF</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="category-section" id="category-brand">
+            <div class="category-header">
+                <div class="category-info">
+                    <span class="category-index">02</span>
+                    <div class="category-text">
+                        <h3 class="category-name">视觉设计</h3>
+                        <p class="category-desc">视觉识别系统与LOGO设计</p>
+                    </div>
+                </div>
+                <span class="category-count">3 Works</span>
+            </div>
+            <div class="works-grid">
+                <article class="work-item work-large" data-category="brand" data-pdf="作品集/LOGO设计/电气与电子校友会.pdf">
+                    <div class="work-image">
+                        <img src="作品集/电气与电子学院LOGO.png" alt="电气与电子学院LOGO" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">品牌标识</span>
+                            <h3 class="work-title">电气与电子校友会 LOGO</h3>
+                            <p class="work-hint">点击预览 PDF</p>
+                        </div>
+                    </div>
+                </article>
+                <div class="work-sub-grid">
+                    <article class="work-item" data-category="brand" data-pdf="作品集/UI设计/伞韵风华.pdf">
+                        <div class="work-image work-image--contain">
+                            <img src="作品集/伞韵风华LOGO.png" alt="伞韵风华LOGO" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <span class="work-category">界面设计</span>
+                                <h3 class="work-title">伞韵风华 APP</h3>
+                                <p class="work-hint">点击预览 PDF</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="work-item" data-category="brand" data-pdf="作品集/UI设计/关东泥韵.pdf">
+                        <div class="work-image work-image--contain">
+                            <img src="作品集/关东泥韵LOGO.png" alt="关东泥韵LOGO" class="img-scale-up" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <span class="work-category">界面设计</span>
+                                <h3 class="work-title">关东泥韵 APP</h3>
+                                <p class="work-hint">点击预览 PDF</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-section" id="category-album">
+            <div class="category-header">
+                <div class="category-info">
+                    <span class="category-index">03</span>
+                    <div class="category-text">
+                        <h3 class="category-name">画册设计</h3>
+                        <p class="category-desc">艺术画册与书籍排版</p>
+                    </div>
+                </div>
+                <span class="category-count">1 Work</span>
+            </div>
+            <div class="works-grid">
+                <article class="work-item work-large" data-category="album" data-album="作品集/画册/敦煌壁画/画板 1.png|作品集/画册/敦煌壁画/画板 1_1.png|作品集/画册/敦煌壁画/画板 1_2.png|作品集/画册/敦煌壁画/画板 1_3.png|作品集/画册/敦煌壁画/画板 1_4.png|作品集/画册/敦煌壁画/画板 1_5.png|作品集/画册/敦煌壁画/画板 1_6.png|作品集/画册/敦煌壁画/画板 1_7.png|作品集/画册/敦煌壁画/画板 1_8.png|作品集/画册/敦煌壁画/画板 1_9.png|作品集/画册/敦煌壁画/画板 11.png|作品集/画册/敦煌壁画/画板 12.png">
+                    <div class="work-image">
+                        <img src="作品集/画册/敦煌壁画/画板 1.png" alt="敦煌壁画画册" loading="lazy" decoding="async">
+                        <div class="work-overlay">
+                            <span class="work-category">画册设计</span>
+                            <h3 class="work-title">敦煌壁画艺术画册</h3>
+                            <p class="work-hint">点击浏览全部 12 页</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="albumLightbox">
+        <div class="lightbox-backdrop"></div>
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-prev" aria-label="上一页">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="lightbox-next" aria-label="下一页">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="lightbox-stage">
+            <div class="lightbox-track">
+                <img class="lightbox-image" src="" alt="">
+                <div class="lightbox-loader">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div class="lightbox-info">
+            <span class="lightbox-title"></span>
+            <span class="lightbox-counter"></span>
+        </div>
+        <div class="lightbox-thumbs"></div>
+    </div>
+
+    <div class="modal" id="pdfModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close">&times;</button>
+            <iframe class="modal-frame" id="pdfFrame"></iframe>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <span class="section-number">02</span>
+                <h2 class="section-title">关于我</h2>
+                <p class="about-description">
+                    拥有多年视觉设计经验，专注于品牌识别系统、用户界面设计与商业插画。
+                    我相信好的设计不仅是美观的表达，更是解决问题的有效工具。
+                    每一个项目都是一次深入理解与创意碰撞的过程。
+                </p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">年设计经验</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">完成项目</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">合作品牌</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-skills">
+                <h3>专业技能</h3>
+                <div class="skills-list">
+                    <div class="skill-tag">视觉设计</div>
+                    <div class="skill-tag">VI系统</div>
+                    <div class="skill-tag">UI/UX设计</div>
+                    <div class="skill-tag">插画创作</div>
+                    <div class="skill-tag">海报设计</div>
+                    <div class="skill-tag">画册排版</div>
+                    <div class="skill-tag">包装设计</div>
+                    <div class="skill-tag">动态图形</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <span class="section-number">03</span>
+            <h2 class="section-title">合作联系</h2>
+            <p class="contact-description">期待与您协作创造精彩的设计作品</p>
+            <div class="contact-info">
+                <span class="contact-item"><span class="contact-icon">📱</span> +86 13457257339</span>
+                <span class="contact-item"><span class="contact-icon">✉</span> 18172116009@163.com</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Designer Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
